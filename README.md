@@ -1,0 +1,1 @@
+[Brogrammer Theme](https://github.com/kenwheeler/brogrammer-theme) for [zed](https://zed.dev/). Shout out to @kenwheeler for the OG theme.
